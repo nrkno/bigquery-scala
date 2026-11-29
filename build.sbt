@@ -91,7 +91,7 @@ lazy val core = crossProject(JVMPlatform)
       "org.typelevel" %% "munit-cats-effect" % "2.2.1" % Test,
       "org.scalameta" %% "munit-scalacheck" % "1.3.1" % Test,
       ("org.apache.avro" % "avro" % "1.12.2").exclude("org.apache.commons", "commons-compress"),
-      "com.lihaoyi" %% "sourcecode" % "0.4.4",
+      "com.lihaoyi" %% "sourcecode" % "0.4.6",
       "org.apache.commons" % "commons-compress" % "1.28.0",
       "co.fs2" %% "fs2-core" % "3.14.0",
       "co.fs2" %% "fs2-io" % "3.14.0",
