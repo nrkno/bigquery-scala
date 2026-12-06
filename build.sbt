@@ -242,7 +242,7 @@ lazy val testing = crossProject(JVMPlatform)
       "org.scalameta" %% "munit" % "1.3.6",
       "org.typelevel" %% "munit-cats-effect" % "2.2.1",
       "ch.qos.logback" % "logback-classic" % "1.2.13" % Test,
-      "org.http4s" %% "http4s-netty-client" % "0.7.4"
+      "org.http4s" %% "http4s-netty-client" % "0.7.5"
     ),
     mimaBinaryIssueFilters := Nil
   )
