@@ -87,7 +87,7 @@ lazy val core = crossProject(JVMPlatform)
       "org.typelevel" %% "cats-core" % "2.13.0",
       "org.typelevel" %% "cats-effect" % "3.7.1",
       "org.typelevel" %% "literally" % "1.2.0",
-      "org.scalameta" %% "munit" % "1.3.6" % Test,
+      "org.scalameta" %% "munit" % "1.3.7" % Test,
       "org.typelevel" %% "munit-cats-effect" % "2.2.1" % Test,
       "org.scalameta" %% "munit-scalacheck" % "1.3.1" % Test,
       ("org.apache.avro" % "avro" % "1.12.2").exclude("org.apache.commons", "commons-compress"),
@@ -208,7 +208,7 @@ lazy val zetasql = crossProject(JVMPlatform)
     libraryDependencies ++= Seq(
       ("com.google.zetasql.toolkit" % "zetasql-toolkit-core" % "0.5.2")
         .exclude("com.google.cloud", "google-cloud-spanner"),
-      "org.scalameta" %% "munit" % "1.3.6",
+      "org.scalameta" %% "munit" % "1.3.7",
       "org.typelevel" %% "munit-cats-effect" % "2.2.1"
     ),
     mimaBinaryIssueFilters := Nil
@@ -223,7 +223,7 @@ lazy val `transfer-client` = crossProject(JVMPlatform)
   .settings(
     name := "bigquery-transfer-client",
     libraryDependencies ++= Seq(
-      "org.scalameta" %% "munit" % "1.3.6",
+      "org.scalameta" %% "munit" % "1.3.7",
       "com.google.cloud" % "google-cloud-bigquerydatatransfer" % "2.102.0",
       "org.typelevel" %% "munit-cats-effect" % "2.2.1"
     ),
@@ -239,7 +239,7 @@ lazy val testing = crossProject(JVMPlatform)
   .settings(
     name := "bigquery-testing",
     libraryDependencies ++= Seq(
-      "org.scalameta" %% "munit" % "1.3.6",
+      "org.scalameta" %% "munit" % "1.3.7",
       "org.typelevel" %% "munit-cats-effect" % "2.2.1",
       "ch.qos.logback" % "logback-classic" % "1.2.13" % Test,
       "org.http4s" %% "http4s-netty-client" % "0.7.4"
